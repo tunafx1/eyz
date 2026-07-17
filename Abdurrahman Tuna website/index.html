@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="tr" class="light">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Abdurrahman Tuna | Eğitimde Yapay Zekâ</title>
+<meta name="description" content="Abdurrahman Tuna — Eğitimde Yapay Zekâ platformunun kurucusu, eğitimci ve araştırmacı. egitimdeyapayzeka.tr ve ReklamÜret projelerinin yaratıcısı.">
+<meta name="keywords" content="Abdurrahman Tuna, egitimdeyapayzeka, egitimdeyapayzeka.tr, eğitimde yapay zeka, sosyal bilgiler, maarif modeli, reklamuret">
+<meta name="author" content="Abdurrahman Tuna">
+<meta property="og:title" content="Abdurrahman Tuna | Eğitimde Yapay Zekâ">
+<meta property="og:description" content="Eğitimde Yapay Zekâ platformunun kurucusu. Ölçme-Değerlendirme uzmanı ve dijital dönüşüm danışmanı.">
+<meta property="og:url" content="https://egitimdeyapayzeka.tr">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "on-surface": "#191c1e",
+          "inverse-surface": "#2d3133",
+          "surface-dim": "#d8dadc",
+          "on-secondary-container": "#423388",
+          "on-tertiary": "#ffffff",
+          "secondary": "#403186",
+          "secondary-fixed": "#e6deff",
+          "secondary-container": "#b0a2fe",
+          "outline": "#717971",
+          "tertiary": "#545f73",
+          "tertiary-container": "#b8c3db",
+          "primary-fixed": "#b5f0c5",
+          "inverse-primary": "#9ad4aa",
+          "on-primary-fixed-variant": "#185131",
+          "on-primary": "#ffffff",
+          "deep-emerald": "#2D5A43",
+          "on-error": "#ffffff",
+          "error": "#ba1a1a",
+          "primary-fixed-dim": "#9ad4aa",
+          "inverse-on-surface": "#eff1f3",
+          "graphite": "#334155",
+          "on-secondary-fixed-variant": "#48398e",
+          "surface-container-low": "#f2f4f6",
+          "indigo-subtle": "#EBE9F5",
+          "surface-container-highest": "#e0e3e5",
+          "on-secondary-fixed": "#1b0062",
+          "tertiary-fixed": "#d8e3fb",
+          "secondary-fixed-dim": "#c9beff",
+          "surface": "#f7f9fb",
+          "error-container": "#ffdad6",
+          "surface-variant": "#e0e3e5",
+          "on-error-container": "#93000a",
+          "primary-container": "#96d0a7",
+          "on-secondary": "#ffffff",
+          "surface-container-high": "#e6e8ea",
+          "on-primary-container": "#235a3a",
+          "tertiary-fixed-dim": "#bcc7de",
+          "on-background": "#191c1e",
+          "background": "#f7f9fb",
+          "surface-container": "#eceef0",
+          "surface-container-lowest": "#ffffff",
+          "surface-bright": "#f7f9fb",
+          "on-primary-fixed": "#00210f",
+          "surface-tint": "#326947",
+          "primary": "#326947",
+          "on-tertiary-fixed": "#111c2d",
+          "on-tertiary-container": "#455064",
+          "on-tertiary-fixed-variant": "#3c475a",
+          "on-surface-variant": "#414942",
+          "outline-variant": "#c0c9bf"
+        },
+        borderRadius: {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        spacing: {
+          "margin-mobile": "20px",
+          "gutter": "24px",
+          "container-max": "1280px",
+          "unit": "8px",
+          "section-gap": "120px"
+        },
+        fontFamily: {
+          "display-lg": ["Hanken Grotesk"],
+          "body-lg": ["Inter"],
+          "headline-xl": ["Hanken Grotesk"],
+          "headline-xl-mobile": ["Hanken Grotesk"],
+          "body-md": ["Inter"],
+          "label-sm": ["JetBrains Mono"],
+          "headline-lg": ["Hanken Grotesk"]
+        },
+        fontSize: {
+          "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+          "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+          "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+          "headline-xl-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+          "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+          "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+          "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .glass-effect {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7);
+  }
+  .hero-gradient {
+    background: linear-gradient(135deg, #f7f9fb 0%, #eceef0 100%);
+  }
+  .card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.08);
+  }
+  html { scroll-behavior: smooth; }
+
+  /* Mobile nav */
+  #mobile-menu { transition: all 0.3s ease; }
+
+  /* Scroll progress bar */
+  #scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #326947, #403186);
+    z-index: 9999;
+    width: 0%;
+    transition: width 0.1s linear;
+  }
+
+  /* Mouse glow follower */
+  #mouse-glow {
+    position: fixed;
+    pointer-events: none;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(50,105,71,0.07) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    transition: left 0.12s ease, top 0.12s ease;
+    will-change: left, top;
+  }
+
+  /* Scroll animations */
+  .fade-in-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1);
+  }
+  .fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Stagger delay for grid children */
+  .stagger-children > *:nth-child(1) { transition-delay: 0s; }
+  .stagger-children > *:nth-child(2) { transition-delay: 0.12s; }
+  .stagger-children > *:nth-child(3) { transition-delay: 0.24s; }
+  .stagger-children > *:nth-child(4) { transition-delay: 0.36s; }
+
+  /* Magnetic button effect */
+  .mag-btn {
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1),
+                box-shadow 0.3s ease;
+  }
+
+  /* Publication card special style */
+  .pub-card {
+    position: relative;
+    overflow: hidden;
+  }
+  .pub-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, #326947, #403186);
+    border-radius: 4px 0 0 4px;
+  }
+
+  /* Text reveal animation */
+  .text-reveal {
+    overflow: hidden;
+  }
+  .text-reveal span {
+    display: inline-block;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.6s cubic-bezier(0.22,1,0.36,1), opacity 0.6s ease;
+  }
+  .text-reveal.visible span {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  /* Timeline connector */
+  .timeline-line::before {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 30px;
+    bottom: -20px;
+    width: 2px;
+    background: linear-gradient(to bottom, #96d0a7, transparent);
+  }
+
+  /* Profile photo hover */
+  .profile-photo-wrap:hover img {
+    transform: scale(1.04);
+  }
+  .profile-photo-wrap img {
+    transition: transform 0.5s cubic-bezier(0.22,1,0.36,1);
+  }
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Scroll progress bar -->
+<div id="scroll-progress"></div>
+<!-- Mouse glow -->
+<div id="mouse-glow"></div>
+
+<!-- =========== HEADER =========== -->
+<header id="site-header" class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm h-20 transition-all duration-300 ease-in-out">
+  <nav class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-gutter h-full">
+    <!-- Brand -->
+    <a href="#home" class="flex items-center gap-3">
+      <img alt="Eğitimde Yapay Zeka Logo" class="h-9 w-auto object-contain" src="eyz logo mor@2x.png"/>
+      <span class="font-display-lg text-headline-lg font-extrabold text-on-surface hidden sm:block">Abdurrahman Tuna</span>
+    </a>
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-primary border-b-2 border-primary font-bold pb-1 font-body-md" href="#home">Anasayfa</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#about">Hakkımda</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#platform">Eğitimde YZ</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#projects">Projeler</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#expertise">Uzmanlık</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#publications">Yayınlar</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#contact">İletişim</a>
+    </div>
+    <!-- CTA + Mobile toggle -->
+    <div class="flex items-center gap-4">
+      <a href="#contact" class="bg-secondary text-on-tertiary px-6 py-2.5 rounded-full font-bold hover:bg-primary transition-all duration-300 hidden md:block">
+        İletişime Geç
+      </a>
+      <button id="menu-btn" class="md:hidden text-on-surface-variant" aria-label="Menü">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+  <!-- Mobile Dropdown -->
+  <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl border-t border-outline-variant/30 px-margin-mobile py-6 space-y-4">
+    <a href="#home" class="block text-on-surface font-semibold py-2 border-b border-outline-variant/20">Anasayfa</a>
+    <a href="#about" class="block text-on-surface-variant py-2 border-b border-outline-variant/20">Hakkımda</a>
+    <a href="#platform" class="block text-on-surface-variant py-2 border-b border-outline-variant/20">Eğitimde YZ</a>
+    <a href="#projects" class="block text-on-surface-variant py-2 border-b border-outline-variant/20">Projeler</a>
+    <a href="#expertise" class="block text-on-surface-variant py-2 border-b border-outline-variant/20">Uzmanlık</a>
+    <a href="#publications" class="block text-on-surface-variant py-2 border-b border-outline-variant/20">Yayınlar</a>
+    <a href="#contact" class="block text-on-surface-variant py-2">İletişim</a>
+    <a href="#contact" class="inline-block bg-secondary text-white px-6 py-2.5 rounded-full font-bold mt-2">İletişime Geç</a>
+  </div>
+</header>
+
+<main class="pt-20">
+
+  <!-- =========== HERO =========== -->
+  <section id="home" class="relative min-h-[90vh] flex items-center overflow-hidden hero-gradient">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row items-center gap-12 lg:gap-20 relative z-10 py-20">
+      <!-- Left Content -->
+      <div class="flex-1 space-y-8 fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+          <span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+          EĞİTİMDE DİJİTAL DÖNÜŞÜM
+        </div>
+        <h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface leading-tight">
+          Eğitimde Yapay Zekâ: <span class="text-primary" id="typing-target">Geleceğin Derslerini</span> Birlikte Tasarlıyoruz
+        </h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Abdurrahman Tuna ile eğitim teknolojilerinde hassasiyet, uzmanlık ve inovasyon. Veriye dayalı kararlarla akademik başarıyı optimize edin.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a href="#platform" class="bg-secondary text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-secondary/20">
+            Platformu Keşfet
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+          <a href="#about" class="border-2 border-primary text-primary px-8 py-4 rounded-full font-bold hover:bg-primary-container/20 transition-all">
+            Hakkımda
+          </a>
+        </div>
+        <!-- Stats row -->
+        <div class="flex flex-wrap gap-8 pt-4 border-t border-outline-variant/30">
+          <div>
+            <p class="font-display-lg text-[32px] font-extrabold text-primary">948+</p>
+            <p class="text-on-surface-variant text-sm font-body-md">Instagram Takipçi</p>
+          </div>
+          <div>
+            <p class="font-display-lg text-[32px] font-extrabold text-primary">3+</p>
+            <p class="text-on-surface-variant text-sm font-body-md">Aktif Proje</p>
+          </div>
+          <div>
+            <p class="font-display-lg text-[32px] font-extrabold text-primary">2024</p>
+            <p class="text-on-surface-variant text-sm font-body-md">Platform Kuruluş</p>
+          </div>
+        </div>
+      </div>
+      <!-- Right Visual -->
+      <div class="flex-1 relative w-full fade-in-up" style="animation-delay: 0.2s">
+        <div class="relative z-10 w-full rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30 aspect-[4/3]">
+          <img class="w-full h-full object-cover" 
+            src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=800&auto=format&fit=crop"
+            alt="Eğitimde Yapay Zeka çalışması" 
+            onerror="this.src='https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&auto=format&fit=crop'"/>
+        </div>
+        <!-- Floating stat card -->
+        <div class="absolute -bottom-5 -left-5 bg-white shadow-xl rounded-xl p-4 flex items-center gap-3 border border-outline-variant/30">
+          <div class="w-10 h-10 bg-primary-fixed rounded-lg flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-xl">trending_up</span>
+          </div>
+          <div>
+            <p class="font-bold text-on-surface text-sm">LGS Başarı Analizi</p>
+            <p class="text-on-surface-variant text-xs">Veri odaklı ölçme sistemi</p>
+          </div>
+        </div>
+        <!-- Decorative blobs -->
+        <div class="absolute -top-10 -right-10 w-40 h-40 bg-primary-container rounded-full blur-3xl opacity-40"></div>
+        <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary-container rounded-full blur-3xl opacity-40"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== HAKKIMDA =========== -->
+  <section id="about" class="py-section-gap bg-surface-container-lowest">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Photo / Identity Column -->
+        <div class="fade-in-up order-2 md:order-1">
+          <div class="relative">
+            <div class="w-full aspect-square max-w-sm mx-auto md:mx-0 rounded-2xl overflow-hidden border-2 border-primary-container shadow-lg profile-photo-wrap">
+              <img src="1728500751433.jpeg"
+                   alt="Abdurrahman Tuna"
+                   class="w-full h-full object-cover"/>
+            </div>
+            <!-- Badge overlay -->
+            <div class="absolute -bottom-4 -right-4 md:right-8 bg-secondary text-white px-5 py-3 rounded-xl shadow-lg font-bold text-sm">
+              <span class="material-symbols-outlined text-base align-middle mr-1">verified</span>
+              Eğitimci & Araştırmacı
+            </div>
+          </div>
+          <!-- Social links -->
+          <div class="mt-10 flex gap-4 justify-center md:justify-start">
+            <a href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-all text-sm font-medium">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              @egitimdeyapayzeka.tr
+            </a>
+            <a href="https://www.linkedin.com/in/abdurrahman-tuna-b39686280/" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:text-secondary hover:border-secondary transition-all text-sm font-medium">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <!-- Text Column -->
+        <div class="order-1 md:order-2 space-y-6 fade-in-up">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-subtle text-secondary font-label-sm text-label-sm">
+            <span class="material-symbols-outlined text-[16px]">person</span>
+            HAKKIMDA
+          </div>
+          <h2 class="font-headline-lg text-headline-lg text-on-surface">Merhaba, Ben <span class="text-primary">Abdurrahman Tuna</span></h2>
+          <p class="text-on-surface-variant font-body-md leading-relaxed">
+            Sosyal Bilgiler alanında yüksek lisans eğitimimi sürdüren bir eğitimci ve araştırmacıyım. Çalışmalarımı <strong class="text-on-surface">Türkiye Yüzyılı Maarif Modeli</strong> çerçevesinde yapay zekâyı <strong class="text-on-surface">interaktif ve oyunlaştırılmış</strong> ders anlatımına entegre ederek geleceğin derslerini şekillendirme üzerine yoğunlaştırıyorum.
+          </p>
+          <p class="text-on-surface-variant font-body-md leading-relaxed">
+            Öğretmenlerin yapay zekâyı <strong class="text-on-surface">güvenli, etik ve yaratıcı</strong> biçimlerde kullanmasını sağlamak için <strong class="text-primary">egitimdeyapayzeka.tr</strong> platformunu kurdum. Animasyonlu öğretim, oyunlaştırma ve LLM destekli ders tasarımı üzerine akademik makaleler kaleme aldım. Aynı zamanda <strong class="text-secondary">ReklamÜret</strong> girişiminin kurucu ortağıyım.
+          </p>
+          <!-- Timeline / Experience -->
+          <div class="space-y-4 pt-2">
+            <div class="relative timeline-line flex gap-4 pb-6">
+              <div class="w-10 h-10 rounded-full bg-indigo-subtle flex items-center justify-center flex-shrink-0 mt-0.5 border-2 border-secondary-container">
+                <span class="material-symbols-outlined text-secondary text-lg">school</span>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface">Yüksek Lisans — Sosyal Bilgiler Eğitimi</p>
+                <p class="text-on-surface-variant text-sm">Maarif Modeli & Yapay Zekâ Entegrasyonu üzerine tez</p>
+                <p class="font-label-sm text-label-sm text-outline mt-1">Devam Ediyor</p>
+              </div>
+            </div>
+            <div class="relative flex gap-4 pb-6">
+              <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5 border-2 border-primary-container">
+                <span class="material-symbols-outlined text-primary text-lg">language</span>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface">Kurucu</p>
+                <p class="text-on-surface-variant text-sm">egitimdeyapayzeka.tr Platformu</p>
+                <p class="font-label-sm text-label-sm text-outline mt-1">2024 — Günümüz</p>
+              </div>
+            </div>
+            <div class="relative flex gap-4 pb-6">
+              <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5 border-2 border-primary-container">
+                <span class="material-symbols-outlined text-primary text-lg">work</span>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface">Eğitimci</p>
+                <p class="text-on-surface-variant text-sm">Özel Ege Atabey Okulları · Aydın</p>
+                <p class="font-label-sm text-label-sm text-outline mt-1">2024 — Günümüz</p>
+              </div>
+            </div>
+            <div class="relative flex gap-4">
+              <div class="w-10 h-10 rounded-full bg-indigo-subtle flex items-center justify-center flex-shrink-0 mt-0.5 border-2 border-secondary-container">
+                <span class="material-symbols-outlined text-secondary text-lg">campaign</span>
+              </div>
+              <div>
+                <p class="font-bold text-on-surface">Kurucu Ortak</p>
+                <p class="text-on-surface-variant text-sm">ReklamÜret · Dijital Pazarlama</p>
+                <p class="font-label-sm text-label-sm text-outline mt-1">2024 — Günümüz</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== EĞİTİMDE YAPAY ZEKA PLATFORMU =========== -->
+  <section id="platform" class="py-section-gap bg-surface">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Platform Mockup -->
+        <div class="order-2 md:order-1 fade-in-up">
+          <div class="relative p-2 bg-white rounded-2xl border border-outline-variant/20 shadow-lg overflow-hidden group">
+            <img class="w-full rounded-xl group-hover:scale-[1.02] transition-transform duration-700"
+                 src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&auto=format&fit=crop"
+                 alt="Eğitimde Yapay Zeka Platform Dashboard"
+                 onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&auto=format&fit=crop'"/>
+            <div class="absolute inset-2 rounded-xl bg-gradient-to-t from-black/30 to-transparent flex items-end p-6">
+              <div class="flex items-center gap-2 bg-white/90 backdrop-blur px-4 py-2 rounded-full">
+                <img src="eyz logo mor@2x.png" alt="logo" class="h-6 w-auto"/>
+                <span class="text-primary font-bold text-sm">egitimdeyapayzeka.tr</span>
+              </div>
+            </div>
+          </div>
+          <!-- Stats below image -->
+          <div class="grid grid-cols-3 gap-4 mt-6">
+            <div class="text-center p-4 rounded-xl bg-primary-fixed/30 border border-primary-container/40">
+              <p class="font-display-lg text-[28px] font-extrabold text-primary">13+</p>
+              <p class="text-on-surface-variant text-xs font-label-sm">İçerik Paylaşımı</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-indigo-subtle border border-secondary-container/40">
+              <p class="font-display-lg text-[28px] font-extrabold text-secondary">948</p>
+              <p class="text-on-surface-variant text-xs font-label-sm">Takipçi</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-tertiary-fixed border border-tertiary-container/40">
+              <p class="font-display-lg text-[28px] font-extrabold text-tertiary">∞</p>
+              <p class="text-on-surface-variant text-xs font-label-sm">Kaynak & Araç</p>
+            </div>
+          </div>
+        </div>
+        <!-- Platform Content -->
+        <div class="order-1 md:order-2 space-y-6 fade-in-up">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+            <span class="material-symbols-outlined text-[16px]">rocket_launch</span>
+            ANA PROJEMİ
+          </div>
+          <h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Eğitimde Yapay Zekâ Platformu
+          </h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Öğretmenler ve eğitim kurumları için özel olarak geliştirilen Türkiye'nin öncü yapay zekâ entegrasyon merkezi. Akademik titizliği teknolojik çeviklikle birleştiriyoruz.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              <span class="text-on-surface-variant">Otomatik soru hazırlama ve madde analizi sistemleri.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              <span class="text-on-surface-variant">Kişiselleştirilmiş öğrenme yolları sunan yapay zekâ asistanları.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              <span class="text-on-surface-variant">Kurumsal düzeyde veri analitiği ve raporlama çözümleri.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              <span class="text-on-surface-variant">MEB uyumlu etik yapay zeka kullanım rehberleri.</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a class="inline-flex items-center gap-2 bg-secondary text-white px-6 py-3 rounded-full font-bold hover:bg-primary transition-all duration-300" href="https://egitimdeyapayzeka.tr" target="_blank" rel="noopener">
+              Platformu Ziyaret Et
+              <span class="material-symbols-outlined text-base">launch</span>
+            </a>
+            <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline underline-offset-4 decoration-2 py-3" href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener">
+              Instagram'ı Takip Et
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== PROJELER =========== -->
+  <section id="projects" class="py-section-gap bg-surface-container-lowest">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="text-center max-w-2xl mx-auto mb-16 fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-subtle text-secondary font-label-sm text-label-sm mb-4">
+          <span class="material-symbols-outlined text-[16px]">folder_special</span>
+          PROJELERİM
+        </div>
+        <h2 class="font-headline-lg text-headline-lg mb-4">Kurduğum Girişimler</h2>
+        <p class="text-on-surface-variant">Eğitim teknolojilerinden dijital pazarlamaya uzanan çok boyutlu proje deneyimi.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Project 1: egitimdeyapayzeka.tr -->
+        <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm card-hover transition-all duration-300 fade-in-up">
+          <div class="h-48 overflow-hidden relative bg-gradient-to-br from-primary-fixed to-surface-container">
+            <div class="absolute inset-0 flex items-center justify-center p-8">
+              <img src="eyz logo mor@2x.png" alt="Eğitimde Yapay Zeka" class="max-h-full w-auto object-contain drop-shadow-sm"/>
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-start justify-between mb-4">
+              <div>
+                <h3 class="font-headline-lg text-[22px] text-on-surface">egitimdeyapayzeka.tr</h3>
+                <p class="text-on-surface-variant text-sm mt-1">Kurucu · 2024 — Günümüz</p>
+              </div>
+              <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Aktif</span>
+            </div>
+            <p class="text-on-surface-variant font-body-md mb-6">
+              Türkiye'nin öncü eğitimde yapay zekâ platformu. Öğretmenler için ders planlama araçları, AI okuryazarlığı içerikleri ve ölçme-değerlendirme sistemleri sunar. Instagram'da <strong>@egitimdeyapayzeka.tr</strong> hesabıyla 948+ eğitimciye ulaşıyor.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Eğitim Teknolojisi</span>
+              <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Yapay Zeka</span>
+              <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Ölçme & Değerlendirme</span>
+            </div>
+            <div class="flex gap-4">
+              <a href="https://egitimdeyapayzeka.tr" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-2 bg-secondary text-white px-5 py-2.5 rounded-full font-bold text-sm hover:bg-primary transition-all">
+                <span class="material-symbols-outlined text-sm">language</span>
+                Web Sitesi
+              </a>
+              <a href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-2 border border-primary text-primary px-5 py-2.5 rounded-full font-bold text-sm hover:bg-primary-container/20 transition-all">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: ReklamÜret -->
+        <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm card-hover transition-all duration-300 fade-in-up">
+          <div class="h-48 overflow-hidden relative bg-gradient-to-br from-indigo-subtle to-secondary-container">
+            <div class="absolute inset-0 flex items-center justify-center flex-col gap-3">
+              <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center border-2 border-secondary/30">
+                <span class="material-symbols-outlined text-secondary" style="font-size: 44px;">campaign</span>
+              </div>
+              <span class="font-display-lg font-extrabold text-secondary text-lg tracking-wide">ReklamÜret</span>
+            </div>
+          </div>
+          <div class="p-8">
+            <div class="flex items-start justify-between mb-4">
+              <div>
+                <h3 class="font-headline-lg text-[22px] text-on-surface">ReklamÜret</h3>
+                <p class="text-on-surface-variant text-sm mt-1">Kurucu Ortak · 2024 — Günümüz</p>
+              </div>
+              <span class="px-2 py-1 bg-secondary/10 text-secondary rounded font-label-sm text-label-sm">Aktif</span>
+            </div>
+            <p class="text-on-surface-variant font-body-md mb-6">
+              Türkiye'deki işletmeler için yüksek kaliteli dijital içerik üretimi ve reklam yönetimi sunan girişim. Instagram, Google ve sosyal medya platformlarında hedef kitleye ulaşan data odaklı kampanyalar tasarlar. Instagram'da <strong>@reklamuret</strong> hesabıyla aktif.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-secondary/10 text-secondary rounded font-label-sm text-label-sm">Dijital Pazarlama</span>
+              <span class="px-2 py-1 bg-secondary/10 text-secondary rounded font-label-sm text-label-sm">İçerik Üretimi</span>
+              <span class="px-2 py-1 bg-secondary/10 text-secondary rounded font-label-sm text-label-sm">Reklam Yönetimi</span>
+            </div>
+            <div class="flex gap-4">
+              <a href="https://www.instagram.com/reklamuret/" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-2 bg-secondary text-white px-5 py-2.5 rounded-full font-bold text-sm hover:bg-primary transition-all">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                @reklamuret
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== UZMANLIK ALANLARI =========== -->
+  <section id="expertise" class="py-section-gap bg-surface">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="text-center max-w-2xl mx-auto mb-16 fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm mb-4">
+          <span class="material-symbols-outlined text-[16px]">star</span>
+          UZMANLIK ALANLARI
+        </div>
+        <h2 class="font-headline-lg text-headline-lg mb-4">Uzmanlık Alanları</h2>
+        <p class="text-on-surface-variant">Yapay zekâ, interaktif öğretim ve Maarif Modeli'nin kesişiminde araştırma ve uygulama.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 stagger-children">
+        <!-- Card 1 -->
+        <div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300 fade-in-up">
+          <div class="w-14 h-14 bg-indigo-subtle rounded-lg flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined text-secondary text-3xl">menu_book</span>
+          </div>
+          <h3 class="font-headline-lg text-[22px] mb-4">Sosyal Bilgiler & Maarif Modeli</h3>
+          <p class="text-on-surface-variant font-body-md">Türkiye Yüzyılı Maarif Modeli çerçevesinde Sosyal Bilgiler derslerini yapay zekâ ile interaktif, oyunlaştırılmış ve animasyonlu biçimlerde yeniden tasarlama.</p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Maarif Modeli</span>
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Sosyal Bilgiler</span>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300 fade-in-up">
+          <div class="w-14 h-14 bg-primary-fixed rounded-lg flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+          </div>
+          <h3 class="font-headline-lg text-[22px] mb-4">Yapay Zekâ & İnteraktif Öğretim</h3>
+          <p class="text-on-surface-variant font-body-md">LLM modelleriyle ders içeriği üretimi, oyunlaştırılmış ders anlatımı, animasyon destekli öğretim ve öğretmenlere yönelik AI copilot stratejileri.</p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Gamification</span>
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Animasyon</span>
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">LLM</span>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300 fade-in-up">
+          <div class="w-14 h-14 bg-tertiary-fixed rounded-lg flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined text-tertiary text-3xl">diversity_3</span>
+          </div>
+          <h3 class="font-headline-lg text-[22px] mb-4">Dijital Dönüşüm & Danışmanlık</h3>
+          <p class="text-on-surface-variant font-body-md">Eğitim kurumları için stratejik dijital dönüşüm, yapay zekâ okuryazarlığı eğitimleri ve MEB uyumlu teknoloji entegrasyonu rehberliği.</p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Strateji</span>
+            <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">AI Okuryazarlığı</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== AKADEMİK YAYINLAR =========== -->
+  <section id="publications" class="py-section-gap bg-surface-container-lowest">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="text-center max-w-2xl mx-auto mb-16 fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-subtle text-secondary font-label-sm text-label-sm mb-4">
+          <span class="material-symbols-outlined text-[16px]">auto_stories</span>
+          AKADEMİK ÇALIŞMALAR
+        </div>
+        <h2 class="font-headline-lg text-headline-lg mb-4">Yayınlanmış Bölümler</h2>
+        <p class="text-on-surface-variant">Eğitimde yapay zekâ, oyunlaştırma ve animasyon konularında kaleme aldığım akademik kitap bölümleri.</p>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Publication 1 -->
+        <div class="bg-white border border-outline-variant pl-8 pr-8 py-8 rounded-xl pub-card card-hover transition-all duration-300 fade-in-up">
+          <div class="flex flex-col md:flex-row md:items-center gap-6">
+            <div class="flex-shrink-0 w-16 h-16 bg-primary-fixed rounded-xl flex items-center justify-center">
+              <span class="font-display-lg font-extrabold text-primary text-xl">16</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-3 mb-2">
+                <span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Bölüm 16 · s. 216–227</span>
+                <span class="px-2 py-1 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant">Kitap Bölümü</span>
+              </div>
+              <h3 class="font-headline-lg text-[20px] text-on-surface mb-2">Oyunlaştırılmış Sosyal Bilgiler Ders Anlatımı</h3>
+              <p class="text-on-surface-variant font-body-md text-sm mb-3">
+                Bu bölümde Sosyal Bilgiler derslerinde oyunlaştırma (gamification) tekniklerinin yapay zekâ destekli biçimlerde uygulanması ele alınmaktadır. Maarif Modeli çerçevesinde interaktif öğrenme ortamlarının nasıl tasarlanabileceğine dair somut yöntemler ve örnekler sunulmaktadır.
+              </p>
+              <p class="font-label-sm text-label-sm text-outline">Mustafa Akkaya, <strong class="text-secondary">Abdurrahman Tuna</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Publication 2 -->
+        <div class="bg-white border border-outline-variant pl-8 pr-8 py-8 rounded-xl pub-card card-hover transition-all duration-300 fade-in-up">
+          <div class="flex flex-col md:flex-row md:items-center gap-6">
+            <div class="flex-shrink-0 w-16 h-16 bg-indigo-subtle rounded-xl flex items-center justify-center">
+              <span class="font-display-lg font-extrabold text-secondary text-xl">17</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-3 mb-2">
+                <span class="px-2 py-1 bg-secondary/10 text-secondary rounded font-label-sm text-label-sm">Bölüm 17 · s. 228–241</span>
+                <span class="px-2 py-1 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant">Kitap Bölümü</span>
+              </div>
+              <h3 class="font-headline-lg text-[20px] text-on-surface mb-2">Animasyonlarla Sosyal Bilgiler Eğitimi</h3>
+              <p class="text-on-surface-variant font-body-md text-sm mb-3">
+                Animasyon tabanlı öğretim materyallerinin Sosyal Bilgiler eğitimine entegrasyonunu inceleyen bu bölüm; görsel öğrenme, dikkat yönetimi ve motivasyon üzerindeki etkileri yapay zekâ araçlarıyla ilişkilendirerek geleceğin ders anlatım modellerini tartışmaktadır.
+              </p>
+              <p class="font-label-sm text-label-sm text-outline">Mustafa Akkaya, <strong class="text-secondary">Abdurrahman Tuna</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== MANTRA / QUOTE =========== -->
+  <section class="py-24 bg-deep-emerald text-on-primary">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center fade-in-up">
+      <div class="inline-block mb-8">
+        <span class="material-symbols-outlined text-5xl opacity-50">format_quote</span>
+      </div>
+      <h2 class="font-headline-xl-mobile md:text-[42px] md:font-headline-xl italic font-light tracking-tight">
+        "Akademik titizlikle tasarlanan <span class="font-extrabold text-primary-fixed not-italic">dijital dönüşüm.</span>"
+      </h2>
+      <p class="mt-8 font-label-sm text-label-sm tracking-[0.2em] opacity-80 uppercase">
+        Hassasiyet · Veri · Gelecek
+      </p>
+      <div class="mt-10 flex flex-wrap justify-center gap-6">
+        <a href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 rounded-full text-white font-medium transition-all border border-white/20">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          @egitimdeyapayzeka.tr
+        </a>
+        <a href="https://www.instagram.com/reklamuret/" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 rounded-full text-white font-medium transition-all border border-white/20">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          @reklamuret
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== İLETİŞİM =========== -->
+  <section id="contact" class="py-section-gap bg-surface-container-lowest">
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+        <!-- Contact Info -->
+        <div class="fade-in-up space-y-8">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm mb-4">
+              <span class="material-symbols-outlined text-[16px]">mail</span>
+              İLETİŞİM
+            </div>
+            <h2 class="font-headline-lg text-headline-lg mb-4">Birlikte Çalışalım</h2>
+            <p class="text-on-surface-variant font-body-md">
+              Kurumunuzda yapay zeka seminerleri, ölçme-değerlendirme danışmanlığı veya dijital pazarlama projeleri için iletişime geçebilirsiniz.
+            </p>
+          </div>
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">location_on</span>
+              </div>
+              <div>
+                <p class="font-semibold text-on-surface">Konum</p>
+                <p class="text-on-surface-variant text-sm">Aydın, Türkiye</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">mail</span>
+              </div>
+              <div>
+                <p class="font-semibold text-on-surface">E-posta</p>
+                <a href="mailto:iletisim@egitimdeyapayzeka.tr" class="text-primary text-sm hover:underline">iletisim@egitimdeyapayzeka.tr</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-primary-fixed rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-primary">language</span>
+              </div>
+              <div>
+                <p class="font-semibold text-on-surface">Web</p>
+                <a href="https://egitimdeyapayzeka.tr" target="_blank" rel="noopener" class="text-primary text-sm hover:underline">egitimdeyapayzeka.tr</a>
+              </div>
+            </div>
+          </div>
+          <!-- Social Links -->
+          <div class="pt-4 border-t border-outline-variant/30">
+            <p class="font-semibold text-on-surface mb-4">Sosyal Medya</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener"
+                 class="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:text-primary hover:border-primary transition-all text-sm">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                Eğitimde YZ
+              </a>
+              <a href="https://www.instagram.com/reklamuret/" target="_blank" rel="noopener"
+                 class="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:text-secondary hover:border-secondary transition-all text-sm">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                ReklamÜret
+              </a>
+              <a href="https://www.linkedin.com/in/abdurrahman-tuna-b39686280/" target="_blank" rel="noopener"
+                 class="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:text-secondary hover:border-secondary transition-all text-sm">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Contact Form -->
+        <div class="bg-white border border-outline-variant rounded-xl p-8 shadow-sm fade-in-up">
+          <h3 class="font-headline-lg text-[22px] mb-6">Mesaj Gönder</h3>
+          <form id="contactForm" class="space-y-5">
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="formName" class="block text-sm font-medium text-on-surface-variant mb-1.5">Ad Soyad</label>
+                <input id="formName" type="text" required placeholder="Ahmet Yılmaz"
+                       class="w-full px-4 py-3 bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-on-surface placeholder-on-surface-variant/50 text-sm font-body-md"/>
+              </div>
+              <div>
+                <label for="formEmail" class="block text-sm font-medium text-on-surface-variant mb-1.5">E-posta</label>
+                <input id="formEmail" type="email" required placeholder="ahmet@email.com"
+                       class="w-full px-4 py-3 bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-on-surface placeholder-on-surface-variant/50 text-sm font-body-md"/>
+              </div>
+            </div>
+            <div>
+              <label for="formSubject" class="block text-sm font-medium text-on-surface-variant mb-1.5">Konu</label>
+              <select id="formSubject" class="w-full px-4 py-3 bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all text-on-surface text-sm font-body-md">
+                <option value="">Seçiniz...</option>
+                <option>Yapay Zeka Semineri</option>
+                <option>Ölçme-Değerlendirme Danışmanlığı</option>
+                <option>Dijital Pazarlama (ReklamÜret)</option>
+                <option>İş Birliği Teklifi</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+            <div>
+              <label for="formMessage" class="block text-sm font-medium text-on-surface-variant mb-1.5">Mesajınız</label>
+              <textarea id="formMessage" rows="5" required placeholder="Kurumunuzu ve projenizi kısaca anlatın..."
+                        class="w-full px-4 py-3 bg-surface rounded-lg border border-outline-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none text-on-surface placeholder-on-surface-variant/50 text-sm font-body-md"></textarea>
+            </div>
+            <div id="formStatus" class="hidden rounded-lg p-4 text-sm font-medium"></div>
+            <button type="submit" id="submitBtn"
+                    class="w-full bg-secondary text-white py-4 rounded-full font-bold hover:bg-primary transition-all duration-300 flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-base">send</span>
+              Mesajı Gönder
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========== FOOTER =========== -->
+<footer class="bg-surface-container w-full">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-12 flex flex-col md:flex-row justify-between items-center gap-8">
+    <div class="flex flex-col items-center md:items-start gap-4">
+      <a href="#home" class="flex items-center gap-3">
+        <img alt="Logo" class="h-8 w-auto object-contain" src="eyz logo mor@2x.png"/>
+        <span class="font-display-lg text-headline-lg text-primary font-extrabold">Abdurrahman Tuna</span>
+      </a>
+      <p class="text-on-tertiary-container text-sm opacity-90 text-center md:text-left max-w-sm font-body-md">
+        Eğitim teknolojilerinde psikometrik veri ve yapay zekâ birlikteliğiyle geleceği inşa ediyoruz.
+      </p>
+      <div class="flex gap-3 mt-1">
+        <a href="https://www.instagram.com/egitimdeyapayzeka.tr/" target="_blank" rel="noopener"
+           class="text-on-surface-variant hover:text-primary transition-colors p-1.5 rounded-lg hover:bg-primary-fixed">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/abdurrahman-tuna-b39686280/" target="_blank" rel="noopener"
+           class="text-on-surface-variant hover:text-secondary transition-colors p-1.5 rounded-lg hover:bg-indigo-subtle">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:iletisim@egitimdeyapayzeka.tr"
+           class="text-on-surface-variant hover:text-primary transition-colors p-1.5 rounded-lg hover:bg-primary-fixed">
+          <span class="material-symbols-outlined text-xl">mail</span>
+        </a>
+      </div>
+    </div>
+    <!-- Quick Links -->
+    <div class="flex flex-col items-center md:items-end gap-6">
+      <div class="flex flex-wrap justify-center gap-6 text-sm font-body-md">
+        <a href="#home" class="text-on-surface-variant hover:text-primary transition-colors">Anasayfa</a>
+        <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors">Hakkımda</a>
+        <a href="#platform" class="text-on-surface-variant hover:text-primary transition-colors">Eğitimde YZ</a>
+        <a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors">Projeler</a>
+        <a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors">İletişim</a>
+      </div>
+      <p class="text-on-tertiary-container text-xs font-body-md">
+        © 2026 Abdurrahman Tuna. Tüm hakları saklıdır. · Precision in Assessment.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  // --- Mouse Glow Follower ---
+  const mouseGlow = document.getElementById('mouse-glow');
+  document.addEventListener('mousemove', (e) => {
+    mouseGlow.style.left = e.clientX + 'px';
+    mouseGlow.style.top = e.clientY + 'px';
+  });
+
+  // --- Scroll Progress Bar ---
+  const scrollProgress = document.getElementById('scroll-progress');
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    scrollProgress.style.width = progress + '%';
+  });
+
+  // --- Sticky Header ---
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('h-16', 'shadow-md');
+      header.classList.remove('h-20', 'shadow-sm');
+    } else {
+      header.classList.add('h-20', 'shadow-sm');
+      header.classList.remove('h-16', 'shadow-md');
+    }
+  });
+
+  // --- Mobile Menu ---
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+  // Close on link click
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+  });
+
+  // --- Intersection Observer for fade-in animations ---
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+  // --- Active Nav Link ---
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('header a.text-on-surface-variant, header a.text-primary');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      if (window.scrollY >= section.offsetTop - 150) current = section.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'font-bold');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('text-primary');
+      }
+    });
+  });
+
+  // --- Contact Form ---
+  const form = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  const submitBtn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    submitBtn.innerHTML = '<span class="material-symbols-outlined text-base animate-spin">autorenew</span> Gönderiliyor...';
+    submitBtn.disabled = true;
+
+    setTimeout(() => {
+      formStatus.className = 'rounded-lg p-4 text-sm font-medium bg-primary-fixed text-on-primary-container';
+      formStatus.innerHTML = '✓ Mesajınız başarıyla iletildi! En kısa sürede geri dönüş yapacağım.';
+      formStatus.classList.remove('hidden');
+      form.reset();
+      submitBtn.innerHTML = '<span class="material-symbols-outlined text-base">send</span> Mesajı Gönder';
+      submitBtn.disabled = false;
+      setTimeout(() => formStatus.classList.add('hidden'), 6000);
+    }, 1500);
+  });
+
+  // --- Magnetic Button Effect ---
+  document.querySelectorAll('a[href="#contact"], a[href="#platform"]').forEach(btn => {
+    btn.addEventListener('mousemove', (e) => {
+      const rect = btn.getBoundingClientRect();
+      const x = (e.clientX - rect.left - rect.width / 2) * 0.18;
+      const y = (e.clientY - rect.top - rect.height / 2) * 0.18;
+      btn.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
+      btn.style.transition = 'transform 0.12s ease';
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.transform = '';
+      btn.style.transition = 'transform 0.5s cubic-bezier(0.22,1,0.36,1)';
+    });
+  });
+
+  // --- 3D Card Tilt Effect ---
+  document.querySelectorAll('.card-hover').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      card.style.transition = 'box-shadow 0.3s ease';
+    });
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const rx = ((e.clientY - rect.top - rect.height / 2) / rect.height) * -5;
+      const ry = ((e.clientX - rect.left - rect.width / 2) / rect.width) * 5;
+      card.style.transform = 'perspective(700px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-6px)';
+      card.style.boxShadow = '0 14px 36px rgba(50,105,71,0.13)';
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+      card.style.boxShadow = '';
+      card.style.transition = 'transform 0.5s cubic-bezier(0.22,1,0.36,1), box-shadow 0.5s ease';
+    });
+  });
+
+  // --- Publication card hover ---
+  document.querySelectorAll('.pub-card').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      card.style.borderColor = 'rgba(50,105,71,0.35)';
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.borderColor = '';
+    });
+  });
+
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Abdurrahman Tuna | Eğitimde Yapay Zekâ &amp; Ölçme Değerlendirme</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#191c1e",
+                    "inverse-surface": "#2d3133",
+                    "surface-dim": "#d8dadc",
+                    "on-secondary-container": "#423388",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#6052a8",
+                    "secondary-fixed": "#e6deff",
+                    "secondary-container": "#b0a2fe",
+                    "outline": "#717971",
+                    "tertiary": "#545f73",
+                    "tertiary-container": "#b8c3db",
+                    "primary-fixed": "#b5f0c5",
+                    "inverse-primary": "#9ad4aa",
+                    "on-primary-fixed-variant": "#185131",
+                    "on-primary": "#ffffff",
+                    "deep-emerald": "#2D5A43",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#9ad4aa",
+                    "inverse-on-surface": "#eff1f3",
+                    "graphite": "#334155",
+                    "on-secondary-fixed-variant": "#48398e",
+                    "surface-container-low": "#f2f4f6",
+                    "indigo-subtle": "#EBE9F5",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary-fixed": "#1b0062",
+                    "tertiary-fixed": "#d8e3fb",
+                    "secondary-fixed-dim": "#c9beff",
+                    "surface": "#f7f9fb",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e0e3e5",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#96d0a7",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "on-primary-container": "#235a3a",
+                    "tertiary-fixed-dim": "#bcc7de",
+                    "on-background": "#191c1e",
+                    "background": "#f7f9fb",
+                    "surface-container": "#eceef0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary-fixed": "#00210f",
+                    "surface-tint": "#326947",
+                    "primary": "#326947",
+                    "on-tertiary-fixed": "#111c2d",
+                    "on-tertiary-container": "#455064",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "on-surface-variant": "#414942",
+                    "outline-variant": "#c0c9bf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "headline-xl-mobile": ["Hanken Grotesk"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-xl-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.7);
+        }
+        .parallax-bg {
+            background-attachment: fixed;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #f7f9fb 0%, #eceef0 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.08);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm h-20 transition-all duration-300 ease-in-out">
+<nav class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-gutter h-full">
+<!-- Brand Logo & Identity -->
+<div class="flex items-center gap-3">
+<img alt="Abdurrahman Tuna Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLu8YU-PuG_mRSWGsvTj64wXIZELlydh8AepkNt2iOZtRUdVPXQjrZPX7nliPwkYPXlX6qONFLP3mTpAkSZPlCY-bkRxWUrS8l5xI9KDJaLM0XwznoGot0IOI90E2E0w_9XH-5UCrgGK9onzSFdbwPS2tOwaaUcYlOq-9GfFftXbD_YoNMsWG9egaaFySiREzCoqdS6jyt8kEX6MWyAJ1eZ9sWLn2CXgTGY6z9g2uNGYi-CrBxED5b7QcBhf"/>
+<span class="font-display-lg text-headline-lg font-extrabold text-on-surface">Abdurrahman Tuna</span>
+</div>
+<!-- Navigation Links - Hidden on Mobile -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-body-md" href="#">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Eğitimde Yapay Zekâ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Publications</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Contact</a>
+</div>
+<!-- Action -->
+<div class="flex items-center gap-4">
+<button class="bg-secondary text-on-tertiary px-6 py-2.5 rounded-full font-bold hover:bg-primary transition-all duration-300">
+                    Consultation
+                </button>
+<!-- Mobile Toggle -->
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden hero-gradient">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row items-center gap-16 relative z-10">
+<div class="flex-1 space-y-8 animate-fade-in">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+                        EĞİTİMDE DİJİTAL DÖNÜŞÜM
+                    </div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface leading-tight">
+                        Eğitimde Yapay Zekâ: <span class="text-primary">Geleceği Şekillendiren</span> Ölçme ve Değerlendirme Çözümleri
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Abdurrahman Tuna ile eğitim teknolojilerinde hassasiyet, uzmanlık ve inovasyon. Veriye dayalı kararlarla akademik başarıyı optimize edin.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-secondary text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-secondary/20">
+                            Projeleri İncele
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-full font-bold hover:bg-primary-container/20 transition-all">
+                            İletişime Geç
+                        </button>
+</div>
+</div>
+<div class="flex-1 relative w-full aspect-square md:aspect-auto">
+<div class="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="A highly detailed and sophisticated image of a modern library environment with a large curved computer screen in the foreground. The screen displays a glowing, neon-green 3D neural brain network with various academic data charts and psychometric metrics floating around it. In the background, soft-focus bookshelves and minimalist wooden furniture create a professional, academic workspace. The lighting is warm and natural, suggesting a high-end educational research facility, maintaining a premium minimalist-modern aesthetic with primary green and indigo accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB04I63Kga2sw4Xj-9RFEr7YWjgRKLPyh4tqFU7sVw3ju-DAKku_GNJNvhmWWRFCUcoRghCRDMieT_VeWpFMyn_D0Tq105V23PY4R3Cf20FsKBe_EwAAAbaxjbraItTEy98hxundqvmyMixQvSbJf--DdwqcE-1LGEf51--0-ULB1W0VHPinpZlO0Juk61F6Wqi0yZggtGf4_1b0RaQQXzP-6hl1ALLbhx0F83EGwdwfvNSaMS6HH7cGE1msmP3f0G9PP7UkPmyXHAr"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary-container rounded-full blur-3xl opacity-40"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary-container rounded-full blur-3xl opacity-40"></div>
+</div>
+</div>
+</section>
+<!-- Featured Platform Section -->
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<div class="relative p-unit bg-white rounded-full border border-outline-variant/20 shadow-sm overflow-hidden aspect-video group">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-700" data-alt="A professional screenshot-style visualization of the egitimdeyapayzeka.tr platform dashboard. The interface shows clean, minimalist charts, progress bars, and AI-driven teacher support tools. The color scheme is predominantly whites and light grays with sharp accents of primary green. The scene is bright and airy, reflecting a clean SaaS application designed for modern educators." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiFHdayRSO_v0tSEc4K1mw515YU0iDqEZNM-_QViJlNMeqedQBIf3biB-qTVaMKVqnQDcBzb4cJLDoxqYVrkwKEa0lUaVwtYFEvpvrViegCz1ygUV_N0ePHwO523ol-3qjKrguymSRZxMOEmU4dxXzuH2S_wb7nl8A6ZMqfvSjodb8_YLTNuZf7yaTG2HSktVc5WrOki7AuumnaSsqM2-LvQa35rsBJFohKS9CrtH0cFwNPFSedWfijGe7-LdIv8mUsL4RNyF-uE0r"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent flex items-end p-8">
+<span class="bg-white/90 backdrop-blur px-4 py-2 rounded-full text-primary font-bold text-sm">egitimdeyapayzeka.tr</span>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+                            Eğitimde Yapay Zekâ Platformu
+                        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Öğretmenler ve eğitim kurumları için özel olarak geliştirilen Türkiye'nin öncü yapay zekâ entegrasyon merkezi. Akademik titizliği teknolojik çeviklikle birleştiriyoruz.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant">Otomatik soru hazırlama ve madde analizi sistemleri.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant">Kişiselleştirilmiş öğrenme yolları sunan yapay zekâ asistanları.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-on-surface-variant">Kurumsal düzeyde veri analitiği ve raporlama çözümleri.</span>
+</li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline underline-offset-4 decoration-2" href="#">
+                            Platformu Keşfet
+                            <span class="material-symbols-outlined">launch</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Areas (Bento Grid Style) -->
+<section class="py-section-gap bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Uzmanlık Alanları</h2>
+<p class="text-on-surface-variant">Psikometrik ölçüm ve ileri teknoloji çözümlerinin kesişim noktasında akademik danışmanlık.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300">
+<div class="w-14 h-14 bg-indigo-subtle rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="analytics">analytics</span>
+</div>
+<h3 class="font-headline-lg text-[24px] mb-4">Ölçme ve Değerlendirme</h3>
+<p class="text-on-surface-variant font-body-md">Madde Analizi, Klasik Test Teorisi ve Madde Tepki Teorisi temelli hassas ölçüm metotları.</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Psikometri</span>
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Veri Madenciliği</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300">
+<div class="w-14 h-14 bg-primary-fixed rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="psychology">psychology</span>
+</div>
+<h3 class="font-headline-lg text-[24px] mb-4">Yapay Zekâ Entegrasyonu</h3>
+<p class="text-on-surface-variant font-body-md">LLM modelleri ile eğitim süreçlerinin otomasyonu ve yapay zekâ tabanlı sınav sistemleri.</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">LLM</span>
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Prompt Engineering</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white border border-outline-variant p-8 rounded-xl card-hover transition-all duration-300">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="school">school</span>
+</div>
+<h3 class="font-headline-lg text-[24px] mb-4">Akademik Danışmanlık</h3>
+<p class="text-on-surface-variant font-body-md">Üniversiteler ve eğitim kurumları için stratejik dijital dönüşüm ve Ar-Ge danışmanlığı.</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Strateji</span>
+<span class="px-2 py-1 bg-primary/10 text-primary rounded font-label-sm text-label-sm">Ar-Ge</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof / Mantra -->
+<section class="py-24 bg-deep-emerald text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center">
+<div class="inline-block mb-8">
+<span class="material-symbols-outlined text-5xl opacity-50" data-icon="format_quote">format_quote</span>
+</div>
+<h2 class="font-headline-xl-mobile md:font-headline-xl italic font-light tracking-tight">
+                    "Akademik titizlikle tasarlanan <span class="font-extrabold text-primary-fixed">dijital dönüşüm.</span>"
+                </h2>
+<p class="mt-8 font-label-sm text-label-sm tracking-[0.2em] opacity-80 uppercase">
+                    Hassasiyet · Veri · Gelecek
+                </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container mt-section-gap w-full relative">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-gap flex flex-col md:flex-row justify-between items-center gap-unit">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="flex items-center gap-3">
+<img alt="Footer Logo" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLu8YU-PuG_mRSWGsvTj64wXIZELlydh8AepkNt2iOZtRUdVPXQjrZPX7nliPwkYPXlX6qONFLP3mTpAkSZPlCY-bkRxWUrS8l5xI9KDJaLM0XwznoGot0IOI90E2E0w_9XH-5UCrgGK9onzSFdbwPS2tOwaaUcYlOq-9GfFftXbD_YoNMsWG9egaaFySiREzCoqdS6jyt8kEX6MWyAJ1eZ9sWLn2CXgTGY6z9g2uNGYi-CrBxED5b7QcBhf"/>
+<span class="font-display-lg text-headline-lg text-primary">Abdurrahman Tuna</span>
+</div>
+<p class="text-on-tertiary-container text-body-md opacity-90 text-center md:text-left max-w-sm">
+                    Eğitim teknolojilerinde psikometrik veri ve yapay zekâ birlikteliğiyle geleceği inşa ediyoruz.
+                </p>
+<div class="flex gap-4 mt-2">
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col items-center md:items-end gap-6">
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-tertiary-container hover:text-primary transition-colors underline underline-offset-4 font-body-md" href="#">Privacy Policy</a>
+<a class="text-on-tertiary-container hover:text-primary transition-colors underline underline-offset-4 font-body-md" href="#">Terms of Service</a>
+<a class="text-on-tertiary-container hover:text-primary transition-colors underline underline-offset-4 font-body-md" href="#">Ethics in AI</a>
+<a class="text-on-tertiary-container hover:text-primary transition-colors underline underline-offset-4 font-body-md" href="#">Accessibility</a>
+</div>
+<p class="text-on-tertiary-container text-label-sm font-body-md">
+                    © 2024 Abdurrahman Tuna. All rights reserved. Precision in Assessment.
+                </p>
+</div>
+</div>
+</footer>
+<!-- Interactive Micro-interactions Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('h-16', 'shadow-md');
+                    header.classList.remove('h-20', 'shadow-sm');
+                } else {
+                    header.classList.add('h-20', 'shadow-sm');
+                    header.classList.remove('h-16', 'shadow-md');
+                }
+            });
+
+            // Intersection Observer for fade-in animations
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.card-hover, .animate-fade-in').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body></html>
